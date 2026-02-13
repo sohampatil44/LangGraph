@@ -1,0 +1,17 @@
+# Virtual environments
+myenv/
+myenv_old/
+venv/
+.env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Database
+*.db
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+.env
